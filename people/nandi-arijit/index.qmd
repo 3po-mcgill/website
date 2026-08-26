@@ -1,0 +1,19 @@
+---
+title: "Arijit Nandi"
+subtitle: "Associate Professor"
+first: "Arijit"
+last: "Nandi"
+people_group: "faculty"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+Institute for Health and Social Policy and Department of Epidemiology, Biostatistics, and Occupational Health, McGill University. Canada Research Chair in Political Economy of Global Health. PhD, Johns Hopkins Bloomberg School of Public Health; former Robert Wood Johnson Health and Society Scholar at Harvard. Research interests include multilevel associations between economic characteristics and population health, the impact of social and economic policies on health disparities globally, and the causal effects of economic interventions on mental health.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Arijit's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

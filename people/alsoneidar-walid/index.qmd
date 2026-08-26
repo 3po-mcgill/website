@@ -1,0 +1,19 @@
+---
+title: "Walid Al-Soneidar"
+subtitle: "PhD Candidate"
+first: "Walid"
+last: "Al-Soneidar"
+people_group: "phd"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, McGill University (supervisors: Dr. Sam Harper and Dr. Belinda Nicolau). Dental degree (Yemen); Fulbright Scholar; Master's in health policy/administration, Washington State University. Research interest at the intersection of oral, social, and cancer epidemiology.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Walid's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

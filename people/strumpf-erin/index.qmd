@@ -1,0 +1,19 @@
+---
+title: "Erin Strumpf"
+subtitle: "Associate Professor; William Dawson Scholar"
+first: "Erin"
+last: "Strumpf"
+people_group: "faculty"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-strumpf.jpg
+  image-shape: round
+---
+
+## Background
+
+Departments of Economics and Epidemiology, Biostatistics and Occupational Health, McGill University. PhD, Health Policy, Harvard University; BA, Smith College. Research in health economics evaluates the impacts of health and social policies using administrative data, surveys, and quasi-experimental designs; actively collaborates with policymakers.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Erin's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

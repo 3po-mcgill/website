@@ -1,0 +1,68 @@
+---
+title: "People"
+page-layout: full
+listing:
+  - id: faculty
+    contents: "*/index.qmd"
+    include:
+      people_group: "faculty"
+    type: grid
+    fields: [title, subtitle, image]
+    sort: "last"
+  - id: masters
+    contents: "*/index.qmd"
+    include:
+      people_group: "masters"
+    type: grid
+    fields: [title, subtitle, image]
+    sort: "last"
+  - id: phd
+    contents: "*/index.qmd"
+    include:
+      people_group: "phd"
+    type: grid
+    fields: [title, subtitle, image]
+    sort: "last"
+  - id: postdoc
+    contents: "*/index.qmd"
+    include:
+      people_group: "postdoc"
+    type: grid
+    fields: [title, subtitle, image]
+    sort: "last"
+---
+
+## Faculty
+
+::: {#faculty}
+:::
+
+## Students
+
+### Master's
+
+::: {#masters}
+:::
+
+### PhD
+
+::: {#phd}
+:::
+
+## Postdoctoral
+
+::: {#postdoc}
+:::
+
+## Alumni
+
+- **Nichole Austin** — Assistant Professor, School of Health Administration, Dalhousie University
+- **Claire Godard-Sebillotte**
+- **Brice Batomen Kuimi** — Postdoctoral scholar, Dalla Lana School of Public Health, University of Toronto
+- **Caroline King** — Biostatistician consultant, Health Authority of Nova Scotia
+- **Robin Richardson** — Postdoctoral research fellow, Psychiatric Epidemiology Training Program, Columbia University ([robinarichardson.com](https://robinarichardson.com))
+- **Mabel Carabali** — Assistant Professor, Université de Montréal
+- **Tanya Murphy** — Data Manager, COVID-19 Immunity Task Force of Canada
+- **Sahar Saeed** — Postdoctoral epidemiologist, Washington University in St. Louis
+
+<!-- TODO(Sam): headshots aren't ported for most people yet -- once you get access to the Squarespace media library, swap each remaining person's `image: ../../images/avatar-placeholder.svg` (in their own people/<slug>/index.qmd) for a real headshot. Also worth double-checking this roster is current before publishing, since the live site may be stale. -->

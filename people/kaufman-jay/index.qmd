@@ -1,0 +1,19 @@
+---
+title: "Jay S. Kaufman"
+subtitle: "Professor"
+first: "Jay"
+last: "Kaufman"
+people_group: "faculty"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, Biostatistics and Occupational Health, McGill University. PhD, epidemiologic science, University of Michigan (1995). Editor, *Epidemiology*; associate editor, *American Journal of Epidemiology*; co-editor of *Methods in Social Epidemiology* (2nd ed., 2017). Research focuses on social epidemiology, analytic methodology, and causal inference.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Jay's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

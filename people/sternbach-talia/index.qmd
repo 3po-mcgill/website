@@ -1,0 +1,19 @@
+---
+title: "Talia Sternbach"
+subtitle: "PhD Candidate"
+first: "Talia"
+last: "Sternbach"
+people_group: "phd"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, McGill University (supervisors: Sam Harper and Jill Baumgartner). BA Environmental Science and MSc Epidemiology, McGill. Research investigates the environmental and cardiovascular health impacts of a clean energy transition program in Northern China.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Talia's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

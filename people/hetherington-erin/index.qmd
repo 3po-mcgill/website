@@ -1,0 +1,19 @@
+---
+title: "Erin Hetherington"
+subtitle: "CIHR Postdoctoral Fellow"
+first: "Erin"
+last: "Hetherington"
+people_group: "postdoc"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+McGill University (supervisor: Sam Harper). PhD Epidemiology, University of Calgary; MPH, Harvard; BA Political Science, McGill. Research focuses on social factors contributing to maternal/child health inequalities, including birth outcomes and service utilization among immigrants and refugees.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Erin's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

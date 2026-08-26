@@ -1,0 +1,19 @@
+---
+title: "Peter Socha"
+subtitle: "PhD Student"
+first: "Peter"
+last: "Socha"
+people_group: "phd"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, McGill University (supervisors: Sam Harper and Jennifer Hutcheon, UBC). BSc Biology, University of Victoria. Thesis research on the effectiveness and long-term safety of antenatal corticosteroid treatment; interests in perinatal epidemiology and causal inference.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Peter's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

@@ -1,0 +1,19 @@
+---
+title: "Seungmi Yang"
+subtitle: "Assistant Professor"
+first: "Seungmi"
+last: "Yang"
+people_group: "faculty"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, Biostatistics and Occupational Health, McGill University. Also affiliated with the Institute of Health and Social Policy and the Centre on Population Dynamics. Chercheur-boursier Junior 1 award holder, Fonds de Recherche du Québec – Santé. Research interests in lifecourse epidemiology and socioeconomic health inequalities, including prenatal and postnatal factors and their health consequences.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Seungmi's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

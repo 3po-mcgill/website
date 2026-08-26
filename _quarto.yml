@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "3PO"
+  site-url: "https://3po.ca"
+  description: "Public Policy and Population Health Observatory"
+  navbar:
+    title: "3PO"
+    logo: images/3po-logo.png
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: people/index.qmd
+        text: People
+      - href: projects.qmd
+        text: Projects
+      - href: work-with-us.qmd
+        text: Work With Us
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: github
+        href: https://github.com/3po-mcgill/website
+        aria-label: GitHub
+  page-footer:
+    center: "© 2026 Public Policy and Population Health Observatory, McGill University"
+
+format:
+  html:
+    theme: materia
+    css: styles.css
+    toc: false
+    grid:
+      body-width: 900px
+
+execute:
+  freeze: auto

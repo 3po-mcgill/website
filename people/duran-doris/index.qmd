@@ -1,0 +1,19 @@
+---
+title: "Doris Durán"
+subtitle: "PhD Student"
+first: "Doris"
+last: "Durán"
+people_group: "phd"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, McGill University. DDS, Finis Terrae University; MSc Public Health, University of Chile. Adjunct researcher, Centre of Population Health, San Sebastián University. Working on head and neck cancer mortality and evaluating the impact of Chilean health reform on breast, stomach, colorectal, and gallbladder cancer.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Doris's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

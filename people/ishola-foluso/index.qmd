@@ -1,0 +1,19 @@
+---
+title: "Foluso Ishola"
+subtitle: "PhD Candidate"
+first: "Foluso"
+last: "Ishola"
+people_group: "phd"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, McGill University (supervisor: Dr. Arijit Nandi). Medical degree, Obafemi Awolowo University, Nigeria; MPH, London School of Hygiene and Tropical Medicine; Chevening Scholar; FRQS doctoral award holder. Interests include policy/program evaluation, reproductive/maternal/child health, and health inequalities.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Foluso's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

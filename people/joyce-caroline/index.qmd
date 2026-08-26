@@ -1,0 +1,19 @@
+---
+title: "Caroline Joyce"
+subtitle: "PhD Candidate"
+first: "Caroline"
+last: "Joyce"
+people_group: "phd"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, McGill University (supervisor: Dr. Arijit Nandi). MPH, University of Pennsylvania; BA Psychology, Scripps College. Interested in policy evaluation for maternal, sexual, and reproductive health; thesis examines the impact of India's national health policy on social inequalities in IUD uptake.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Caroline's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

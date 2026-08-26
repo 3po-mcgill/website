@@ -1,0 +1,19 @@
+---
+title: "Sarah Windle"
+subtitle: "PhD Candidate"
+first: "Sarah"
+last: "Windle"
+people_group: "phd"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, McGill University (supervisor: Dr. Arijit Nandi). Research interests in policy evaluation and maternal/child health; prior work in clinical trials and knowledge syntheses on smoking cessation, e-cigarettes, and cannabis legalization.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Sarah's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

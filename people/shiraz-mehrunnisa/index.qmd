@@ -1,0 +1,19 @@
+---
+title: "Mehrunnisa Shiraz"
+subtitle: "MSc Public Health Student"
+first: "Mehrunnisa"
+last: "Shiraz"
+people_group: "masters"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+BSc Psychology, McMaster University. Interested in the evaluation of social policies promoting health equity, disability justice, healthcare efficiency, and women's health and safety.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Mehrunnisa's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

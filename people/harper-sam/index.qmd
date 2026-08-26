@@ -1,0 +1,19 @@
+---
+title: "Sam Harper"
+subtitle: "Associate Professor"
+first: "Sam"
+last: "Harper"
+people_group: "faculty"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-harper.JPG
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, Biostatistics &amp; Occupational Health, McGill University. Member, McGill Centre on Population Dynamics; member, 3PO. Holds an endowed chair at Erasmus University Medical Center. Research focuses on population health and its social distribution, with interests in impact evaluation, reproducible research, measuring health inequalities, global health, demography, causal inference, and ethical issues.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Sam's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

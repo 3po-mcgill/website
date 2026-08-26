@@ -1,0 +1,19 @@
+---
+title: "Laura Davis"
+subtitle: "PhD Candidate"
+first: "Laura"
+last: "Davis"
+people_group: "phd"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, Biostatistics and Occupational Health, McGill University (supervisor: Dr. Erin Strumpf). MSc, Queen's University. Former cancer epidemiology research coordinator; interested in social determinants affecting vulnerable populations and cancer care access.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Laura's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

@@ -1,0 +1,13 @@
+---
+title: "Contact"
+---
+
+## Get in touch
+
+**Public Policy and Population Health Observatory**
+School of Population and Global Health
+McGill University
+2001 Avenue McGill, Suite 1200
+Montreal, Quebec, Canada H3A 1A3
+
+<!-- TODO(Sam): the live site mentions an email contact option but I didn't find a published address -- add the group's contact email here, plus any social/lab links you'd like listed. -->

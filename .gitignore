@@ -47,3 +47,15 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# Quarto
+/.quarto/
+/_site/
+
+**/*.quarto_ipynb
+
+# macOS
+.DS_Store
+
+# scratch image working files
+images/_wip_*

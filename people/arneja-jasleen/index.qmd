@@ -1,0 +1,19 @@
+---
+title: "Jasleen Arneja"
+subtitle: "PhD Student"
+first: "Jasleen"
+last: "Arneja"
+people_group: "phd"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, McGill University (supervisor: Dr. Arijit Nandi). Interested in how social, political, and economic factors drive health and development disparities, with a focus on paid sick leave policies.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Jasleen's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

@@ -1,0 +1,29 @@
+---
+title: "About Us"
+---
+
+## About 3PO
+
+3PO — the Public Policy and Population Health Observatory — is a network of researchers studying the effects of policies and programs on health and health inequality, using rigorous evaluation methods.
+
+## Research methods
+
+We draw on two broad approaches to evaluation:
+
+**Experimental.** Randomized controlled trials, in which groups are randomly assigned to a policy or program (or not), allowing us to isolate its causal effect.
+
+**Quasi-experimental.** Methods that make use of naturally occurring variation — identifying groups that were and were not affected by a policy change — to estimate causal effects when randomization isn't feasible.
+
+## Research collaboration
+
+3PO researchers and their students working on health policy evaluation meet biweekly at McGill's Institute for Health and Social Policy to share work and get feedback. See [Work With Us](work-with-us.qmd) if you'd like to join.
+
+## Setting standards
+
+Network participants follow a shared policy on transparency and reproducibility in research.
+
+## Policy outreach
+
+3PO shares findings through conferences and research briefs. *(content to be updated — check live site for current briefs/events)*
+
+<!-- TODO(Sam): the live /about-us page kept 429'ing when I tried to fetch it directly (Squarespace rate limit) -- the content above is reconstructed from the 3po.ca homepage text from our last session. Worth a quick eyeball against https://www.3po.ca/about-us before this goes live, in case the dedicated About page has more detail than the homepage summary. -->

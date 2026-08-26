@@ -1,0 +1,19 @@
+---
+title: "Sherry Shu-Yeu Hou"
+subtitle: "PhD Candidate"
+first: "Sherry"
+last: "Hou"
+people_group: "phd"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, McGill University (supervisor: Dr. Arijit Nandi). MPH and BA International Relations, Tufts University. Interested in health equity, mental health, and policy evaluation; dissertation focuses on caregiving and mental health among older adults in Canada and Europe.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Sherry's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

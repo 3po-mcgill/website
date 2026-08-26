@@ -1,0 +1,22 @@
+---
+title: "3PO"
+subtitle: "Public Policy and Population Health Observatory"
+page-layout: full
+---
+
+::: {.hero}
+## Identifying evidence-based interventions for improving population health and promoting health equity
+:::
+
+3PO is a network of researchers studying the effects of policies and programs on health and health inequality, using rigorous evaluation methods to generate evidence that can inform policy and practice.
+
+We are based at the [Institute for Health and Social Policy](https://www.mcgill.ca/ihsp/) at McGill University.
+
+## What we do
+
+- **[About us](about.qmd)** — our approach to research and evaluation
+- **[People](people/index.qmd)** — faculty, students, postdocs, and alumni
+- **[Projects](projects.qmd)** — policy, program, and clinical intervention evaluations
+- **[Work with us](work-with-us.qmd)** — join our biweekly research meetings
+
+<!-- TODO(Sam): confirm this is the tagline/mission text you want on the homepage -- pulled from the live site. -->

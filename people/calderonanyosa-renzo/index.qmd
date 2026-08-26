@@ -1,0 +1,19 @@
+---
+title: "Renzo Calderon-Anyosa"
+subtitle: "PhD Student"
+first: "Renzo"
+last: "Calderon-Anyosa"
+people_group: "phd"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, McGill University. MD and MSc Biomedical Informatics in Global Health, Cayetano Heredia University, Lima, Peru. Interested in evaluating public policies on social and gender inequality in healthcare, and neglected and chronic diseases; thesis evaluates the impact of social interventions on gender-based violence in the Americas.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Renzo's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

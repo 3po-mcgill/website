@@ -1,0 +1,19 @@
+---
+title: "Francesca del Giorgio"
+subtitle: "Master's Student"
+first: "Francesca"
+last: "Giorgio"
+people_group: "masters"
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-placeholder.svg
+  image-shape: round
+---
+
+## Background
+
+2nd-year master's student, Epidemiology, McGill University (supervisors: Dr. Jay Kaufman, Dr. Joanna Merckx, Dr. Olivier Drouin, CHU Sainte-Justine). BA Anthropology, Concordia University. Investigating the impact of the COVID-19 pandemic on non-communicable disease incidence and outcomes at pediatric emergency departments in Canada.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Francesca's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->
