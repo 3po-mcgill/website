@@ -4,11 +4,12 @@ subtitle: "PhD Candidate"
 first: "Talia"
 last: "Sternbach"
 people_group: "phd"
+image: ../../images/avatar-sternbach.jpg
 page-layout: full
 about:
   id: about
   template: trestles
-  image: ../../images/avatar-placeholder.svg
+  image: ../../images/avatar-sternbach.jpg
   image-shape: round
 ---
 

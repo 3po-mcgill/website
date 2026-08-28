@@ -4,11 +4,12 @@ subtitle: "PhD Candidate"
 first: "Foluso"
 last: "Ishola"
 people_group: "phd"
+image: ../../images/avatar-ishola.jpg
 page-layout: full
 about:
   id: about
   template: trestles
-  image: ../../images/avatar-placeholder.svg
+  image: ../../images/avatar-ishola.jpg
   image-shape: round
 ---
 

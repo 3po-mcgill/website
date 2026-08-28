@@ -8,21 +8,20 @@ website:
   description: "Public Policy and Population Health Observatory"
   navbar:
     title: "3PO"
-    logo: images/3po-logo.png
-    left:
+    logo: images/3po.ico
+    right:
       - href: index.qmd
         text: Home
       - href: about.qmd
         text: About
       - href: people/index.qmd
         text: People
-      - href: projects.qmd
+      - href: projects/index.qmd
         text: Projects
       - href: work-with-us.qmd
         text: Work With Us
       - href: contact.qmd
         text: Contact
-    right:
       - icon: github
         href: https://github.com/3po-mcgill/website
         aria-label: GitHub
@@ -31,11 +30,13 @@ website:
 
 format:
   html:
-    theme: materia
+    theme: litera
     css: styles.css
     toc: false
     grid:
       body-width: 900px
+    resources:
+      - images
 
 execute:
   freeze: auto

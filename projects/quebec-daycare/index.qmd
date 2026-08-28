@@ -1,0 +1,18 @@
+---
+title: "Evaluating Quebec Childcare Policy"
+category: "Policy Evaluation"
+image: featured.png
+page-layout: full
+---
+
+![](featured.png)
+
+Quebec's universal, publicly funded childcare program was introduced in 1997 to advance early childhood development and reduce social disparities in children's school readiness. The policy phased in subsidized spaces for pre-kindergarten children through regulated educational childcare centres (*Centres de la Petite Enfance*, or CPEs), day care centres, CPE-affiliated home childcare, and school daycares, alongside quality standards such as staff-to-child ratios, educational curricula, and mandated staff training.
+
+Prior evaluations of the program found that it increased maternal labour force attachment and childcare use, though results for children's and parents' health outcomes have been mixed. Rather than relying on province-wide aggregate effects, our research compares outcomes for children who primarily used high-quality, CPE-affiliated childcare against those who did not, and examines whether the effects of program-affiliated childcare vary across socioeconomic groups — testing whether the program has reduced, rather than simply shifted, inequalities in child health and development. We follow children from elementary school into adolescence to assess both short- and long-term impacts.
+
+## Publications
+
+- Murphy T, Kaufman JS, Weinstock D, Yang S. Effect of preschool childcare on school-aged children's adiposity in Quebec, Canada. *Paediatric and Perinatal Epidemiology* 2021.
+
+<!-- TODO(Sam): ported from the live site's "quebec-daycare" page -- check for more recent publications to add. -->

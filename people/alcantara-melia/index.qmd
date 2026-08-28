@@ -4,11 +4,12 @@ subtitle: "Master's Student"
 first: "Melia"
 last: "Alcantara"
 people_group: "masters"
+image: ../../images/avatar-alcantara.jpg
 page-layout: full
 about:
   id: about
   template: trestles
-  image: ../../images/avatar-placeholder.svg
+  image: ../../images/avatar-alcantara.jpg
   image-shape: round
 ---
 

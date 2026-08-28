@@ -1,0 +1,9 @@
+---
+title: "Team-Based Primary Care"
+category: "Program Evaluation"
+page-layout: full
+---
+
+This project examines how interdisciplinary, team-based primary care models affect access, quality of care, hospital readmissions, and healthcare costs.
+
+<!-- TODO(Sam): this is still just the one-line summary from the old "our-impact" page -- no dedicated project page existed on the live site to port. Expand with methods, data, and publications when available. -->

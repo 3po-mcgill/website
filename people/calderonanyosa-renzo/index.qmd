@@ -4,11 +4,12 @@ subtitle: "PhD Student"
 first: "Renzo"
 last: "Calderon-Anyosa"
 people_group: "phd"
+image: ../../images/avatar-calderonanyosa.JPG
 page-layout: full
 about:
   id: about
   template: trestles
-  image: ../../images/avatar-placeholder.svg
+  image: ../../images/avatar-calderonanyosa.JPG
   image-shape: round
 ---
 

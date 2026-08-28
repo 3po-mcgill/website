@@ -4,11 +4,12 @@ subtitle: "PhD Student"
 first: "Peter"
 last: "Socha"
 people_group: "phd"
+image: ../../images/avatar-socha.jpg
 page-layout: full
 about:
   id: about
   template: trestles
-  image: ../../images/avatar-placeholder.svg
+  image: ../../images/avatar-socha.jpg
   image-shape: round
 ---
 

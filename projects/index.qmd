@@ -1,0 +1,43 @@
+---
+title: "Projects"
+page-layout: full
+listing:
+  - id: policy
+    contents: "*/index.qmd"
+    include:
+      category: "Policy Evaluation"
+    type: grid
+    fields: [title, subtitle, description, image]
+    sort: "title"
+  - id: program
+    contents: "*/index.qmd"
+    include:
+      category: "Program Evaluation"
+    type: grid
+    fields: [title, subtitle, description, image]
+    sort: "title"
+  - id: clinical
+    contents: "*/index.qmd"
+    include:
+      category: "Evaluation of Clinical Interventions"
+    type: grid
+    fields: [title, subtitle, description, image]
+    sort: "title"
+---
+
+Stronger understanding of how public policy can influence the social determinants of health is essential. Our projects fall into three broad areas.
+
+## Policy Evaluation
+
+::: {#policy}
+:::
+
+## Program Evaluation
+
+::: {#program}
+:::
+
+## Evaluation of Clinical Interventions
+
+::: {#clinical}
+:::

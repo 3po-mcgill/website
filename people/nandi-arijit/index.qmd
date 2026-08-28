@@ -4,11 +4,12 @@ subtitle: "Associate Professor"
 first: "Arijit"
 last: "Nandi"
 people_group: "faculty"
+image: ../../images/avatar-nandi.jpg
 page-layout: full
 about:
   id: about
   template: trestles
-  image: ../../images/avatar-placeholder.svg
+  image: ../../images/avatar-nandi.jpg
   image-shape: round
 ---
 

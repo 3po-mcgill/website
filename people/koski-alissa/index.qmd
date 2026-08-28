@@ -1,0 +1,20 @@
+---
+title: "Alissa Koski"
+subtitle: "Associate Professor"
+first: "Alissa"
+last: "Koski"
+people_group: "faculty"
+image: ../../images/avatar-koski.jpg
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-koski.jpg
+  image-shape: round
+---
+
+## Background
+
+Epidemiology, Biostatistics &amp; Occupational Health and School of Population and Global Health, McGill University. Research examines the social determinants of women's health and well-being in low-income countries, with a focus on child marriage in sub-Saharan Africa, South Asia, and North America, and harm reduction approaches to female genital cutting. Other interests include quasi-experimental methods and global health ethics.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Alissa's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

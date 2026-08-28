@@ -1,0 +1,23 @@
+---
+title: "EPICER"
+subtitle: "Evaluating the Policy Impact of Childhood Education Reforms"
+category: "Policy Evaluation"
+page-layout: full
+---
+
+Research in early childhood development shows that high-quality early childhood education and care (ECEC) can support the development of children's cognitive skills, and that the early-life environment shapes brain development and the formation of socio-emotional and behavioral skills. The provision of quality ECEC is increasingly viewed as one of the most cost-effective mechanisms for improving health, well-being, and human capital over the life course, and was enshrined as a United Nations Sustainable Development Goal.
+
+This project examines the impacts of large-scale ECEC reforms undertaken in high-income countries between 1995 and 2008, to determine which interventions were most effective at increasing coverage of services and, ultimately, at improving adolescent scholastic achievement, health, and well-being.
+
+This research is supported by a grant from the Social Sciences and Humanities Research Council of Canada (SSHRC).
+
+## Investigators
+
+- **[Arijit Nandi](../../people/nandi-arijit/index.qmd)** (Principal Investigator) — Associate Professor, Institute for Health and Social Policy and Department of Epidemiology, Biostatistics, and Occupational Health, McGill University; Canada Research Chair in the Political Economy of Global Health.
+- **Emis Akbari** — Professor and Coordinator, School of Early Childhood, George Brown College; Adjunct Professor, Applied Psychology and Human Development, OISE, University of Toronto. Co-author of the *Early Childhood Education Report*.
+- **Jere R. Behrman** — Kenan Professor of Economics and Sociology, University of Pennsylvania. Research in empirical microeconomics, economic development, and early childhood development.
+- **Frank Elgar** — Associate Professor, Department of Psychiatry and Institute for Health and Social Policy, McGill University. Research on social inequalities in health and family influences on child mental health.
+- **Linda White** — RBC Chair in Economic and Public Policy; Professor of Political Science, Munk School of Global Affairs and Public Policy, University of Toronto. Research on comparative social and family policy, including early childhood education and parental leave.
+- **[Seungmi Yang](../../people/yang-seungmi/index.qmd)** — Assistant Professor, Department of Epidemiology, Biostatistics and Occupational Health, McGill University.
+
+<!-- TODO(Sam): ported from the live site's "epicer" page, which wasn't in the summary bullet list on the old "our-impact" page -- confirm this should be a separate project rather than folded into PROSPERED, and check whether it's still active/should note a status. -->

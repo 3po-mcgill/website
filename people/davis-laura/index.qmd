@@ -4,11 +4,12 @@ subtitle: "PhD Candidate"
 first: "Laura"
 last: "Davis"
 people_group: "phd"
+image: ../../images/avatar-davis.jpg
 page-layout: full
 about:
   id: about
   template: trestles
-  image: ../../images/avatar-placeholder.svg
+  image: ../../images/avatar-davis.jpg
   image-shape: round
 ---
 

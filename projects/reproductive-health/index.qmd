@@ -1,0 +1,9 @@
+---
+title: "Reproductive Health Restrictions"
+category: "Policy Evaluation"
+page-layout: full
+---
+
+This project distinguishes the causal effects of restrictive and empowering reproductive health policies on abortion rates, using state-level variation in policy as a natural experiment.
+
+<!-- TODO(Sam): this is still just the one-line summary from the old "our-impact" page -- no dedicated project page existed on the live site to port. Expand with methods, data, and publications when available. -->

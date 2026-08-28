@@ -4,11 +4,12 @@ subtitle: "PhD Student"
 first: "Jasleen"
 last: "Arneja"
 people_group: "phd"
+image: ../../images/avatar-arneja.jpeg
 page-layout: full
 about:
   id: about
   template: trestles
-  image: ../../images/avatar-placeholder.svg
+  image: ../../images/avatar-arneja.jpeg
   image-shape: round
 ---
 

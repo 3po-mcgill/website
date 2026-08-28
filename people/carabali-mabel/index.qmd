@@ -1,0 +1,20 @@
+---
+title: "Mabel Carabali"
+subtitle: "Associate Professor; Canada Research Chair (Tier 2)"
+first: "Mabel"
+last: "Carabali"
+people_group: "faculty"
+image: ../../images/avatar-carabali.jpg
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-carabali.jpg
+  image-shape: round
+---
+
+## Background
+
+Canada Research Chair (Tier 2) in Methods to Address Health Inequalities, Epidemiology, Biostatistics &amp; Occupational Health and School of Population and Global Health, McGill University. MD, Universidad Libre (Colombia); PhD, Epidemiology, McGill University. A social and infectious disease epidemiologist, her research addresses measurement error and underreporting in surveillance data, health inequalities, and fever surveillance for emerging pathogens in Latin America.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Mabel's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

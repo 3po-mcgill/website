@@ -1,0 +1,20 @@
+---
+title: "Dimitra Panagiotoglou"
+subtitle: "Associate Professor; Canada Research Chair (Tier 2)"
+first: "Dimitra"
+last: "Panagiotoglou"
+people_group: "faculty"
+image: ../../images/avatar-panagiotoglou.jpg
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image: ../../images/avatar-panagiotoglou.jpg
+  image-shape: round
+---
+
+## Background
+
+Canada Research Chair (Tier 2), Epidemiology, Biostatistics &amp; Occupational Health and School of Population and Global Health, McGill University. PhD, Health Services Research, University of British Columbia. A health services researcher and economist, her work uses health economics and quasi-experimental designs to evaluate the effects of policies and interventions on people living with HIV/AIDS, hepatitis C, mental illness, and substance use disorders.
+
+<!-- TODO(Sam): once the 3PO publications collection exists, add a filtered listing of Dimitra's papers here (same pattern as the Masiello site: a `listing` scoped by author). -->

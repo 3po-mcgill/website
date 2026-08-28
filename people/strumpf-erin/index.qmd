@@ -4,6 +4,7 @@ subtitle: "Associate Professor; William Dawson Scholar"
 first: "Erin"
 last: "Strumpf"
 people_group: "faculty"
+image: ../../images/avatar-strumpf.jpg
 page-layout: full
 about:
   id: about

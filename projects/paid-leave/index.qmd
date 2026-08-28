@@ -1,0 +1,21 @@
+---
+title: "Paid Family and Medical Leave"
+category: "Policy Evaluation"
+image: featured.png
+page-layout: full
+---
+
+![](featured.png)
+
+Parental and medical leave policies let employees take time away from work for pregnancy and birth, personal illness, or to care for sick children, parents, and spouses. By 2013, every OECD country except the United States offered some form of national paid leave; over the past two decades there have been hundreds of legislative changes governing paid leave, with substantial variation across and within countries in eligibility, duration, and generosity.
+
+From a population health perspective, paid leave can shape health across the life course: it creates time for preventive care and health-promoting behaviours, reduces work-family conflict, and may increase use of health services among people managing a covered condition or caring for family members. Prior evaluations have linked paid parental leave to reduced infant and child mortality — for example, a 10-week extension of paid leave has been associated with roughly a 2.5% decrease in infant mortality and a 3% decrease in child mortality.
+
+This project examines paid leave policies in the United States and across the OECD. Work to date has assessed the health effects of paid parental leave in California and New Jersey on infants, and the impact of paid medical and adult-care leave on employment across European OECD countries.
+
+## Publications
+
+- Jahagirdar D, Dimitris M, Strumpf E, Kaufman J, Harper S, Heymann J, Atabay E, Vincent I, Nandi A. Balancing work and care: The effect of paid adult medical leave policies on employment in Europe. *Journal of Social Policy* 2020;1–17. doi:[10.1017/S0047279420000264](https://doi.org/10.1017/S0047279420000264)
+- Nandi A, Jahagirdar D, Dimitris MC, et al. The impact of parental and medical leave policies on socioeconomic and health outcomes in OECD countries: A systematic review of the empirical literature. *The Milbank Quarterly* 2018. doi:[10.1111/1468-0009.12340](https://doi.org/10.1111/1468-0009.12340)
+
+<!-- TODO(Sam): ported from the live site's "paid-leave-1" page -- check for more recent publications to add. -->

@@ -1,3 +1,55 @@
-/* Site-wide custom styles. Currently empty -- the earlier single-page
-   people photo grid was replaced by Quarto's built-in `listing` grid
-   (see people/index.qmd), which needs no custom CSS. */
+/* Site-wide custom styles. The earlier single-page people photo grid was
+   replaced by Quarto's built-in `listing` grid (see people/index.qmd). */
+
+/* People grid thumbnails: Quarto's default grid card image uses
+   object-fit: cover centered, which crops the top off many portrait
+   headshots (heads were getting cut off). Use `contain` instead so the
+   whole photo is always visible, same approach as MasielloGroup's
+   `.listing-box-image` (github.com/MasielloGroup/MasielloGroupWebsite). */
+.quarto-listing-container-grid .thumbnail-image {
+  object-fit: contain !important;
+  background-color: #f2f2f2;
+}
+
+/* Homepage hero: full-bleed background photo with a text card on top,
+   modeled on https://github.com/MasielloGroup/MasielloGroupWebsite */
+.hero-background {
+  background-image: url("images/pexels-photo-286344.jpeg");
+  background-size: 70%;
+  background-position: center 30%;
+  background-repeat: no-repeat;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.hero-box {
+  background-color: none;
+  max-width: 300px;
+  padding: 1.75rem 2rem;
+  border-radius: 4px;
+  margin-left: 8vw;
+}
+
+.hero-title {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .hero-background {
+    min-height: 320px;
+    padding: 1rem 0;
+  }
+  .hero-box {
+    margin-left: 5vw;
+    margin-right: 5vw;
+    max-width: none;
+  }
+  .hero-title {
+    font-size: 1.5rem;
+  }
+}

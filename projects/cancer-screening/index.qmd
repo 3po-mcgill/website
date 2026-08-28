@@ -1,0 +1,9 @@
+---
+title: "Cancer Screening Guidelines"
+category: "Evaluation of Clinical Interventions"
+page-layout: full
+---
+
+This project investigates how age-specific cancer screening recommendations affect detection rates and equity in detection across socioeconomic groups.
+
+<!-- TODO(Sam): this is still just the one-line summary from the old "our-impact" page -- no dedicated project page existed on the live site to port. Expand with methods, data, and publications when available. -->

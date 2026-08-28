@@ -4,11 +4,12 @@ subtitle: "Master's Student"
 first: "Francesca"
 last: "Giorgio"
 people_group: "masters"
+image: ../../images/avatar-delgiorgio.jpeg
 page-layout: full
 about:
   id: about
   template: trestles
-  image: ../../images/avatar-placeholder.svg
+  image: ../../images/avatar-delgiorgio.jpeg
   image-shape: round
 ---
 

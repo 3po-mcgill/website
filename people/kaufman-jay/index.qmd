@@ -4,11 +4,12 @@ subtitle: "Professor"
 first: "Jay"
 last: "Kaufman"
 people_group: "faculty"
+image: ../../images/avatar-kaufman.jpg
 page-layout: full
 about:
   id: about
   template: trestles
-  image: ../../images/avatar-placeholder.svg
+  image: ../../images/avatar-kaufman.jpg
   image-shape: round
 ---
 

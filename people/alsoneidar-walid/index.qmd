@@ -4,11 +4,12 @@ subtitle: "PhD Candidate"
 first: "Walid"
 last: "Al-Soneidar"
 people_group: "phd"
+image: ../../images/avatar-alsoneidar.jpg
 page-layout: full
 about:
   id: about
   template: trestles
-  image: ../../images/avatar-placeholder.svg
+  image: ../../images/avatar-alsoneidar.jpg
   image-shape: round
 ---
 

@@ -4,11 +4,12 @@ subtitle: "Assistant Professor"
 first: "Seungmi"
 last: "Yang"
 people_group: "faculty"
+image: ../../images/avatar-yang.png
 page-layout: full
 about:
   id: about
   template: trestles
-  image: ../../images/avatar-placeholder.svg
+  image: ../../images/avatar-yang.png
   image-shape: round
 ---
 
