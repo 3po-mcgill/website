@@ -4,6 +4,14 @@ subtitle: "Affordable daycare to empower Indian women"
 category: "Program Evaluation"
 image: featured.png
 page-layout: full
+listing:
+  id: pubs
+  contents: "../../papers/*.qmd"
+  include:
+    categories: "Uttam Unnati Study"
+  type: default
+  sort: "date desc"
+  fields: [title, subtitle, description]
 ---
 
 ![](featured.png)
@@ -14,13 +22,7 @@ We used a cluster-randomized trial to evaluate the effect of a community-based d
 
 This project was funded through the Growth and Economic Opportunities for Women (GrOW) initiative.
 
-## Publications
+## Related Publications
 
-- Nandi A, Agarwal P, Chandrashekar A, Harper S. Access to affordable daycare and women's economic opportunities: evidence from a cluster-randomised intervention in India. *Journal of Development Effectiveness* 2020;12(3):219–239. doi:[10.1080/19439342.2020.1773898](https://doi.org/10.1080/19439342.2020.1773898)
-- Richardson R, Nandi A, Jaswal S, Harper S. The effect of intimate partner violence on women's mental distress: a prospective cohort study of 3010 rural Indian women. *Social Psychiatry and Psychiatric Epidemiology* 2019;1–9. doi:[10.1007/s00127-019-01735-5](https://doi.org/10.1007/s00127-019-01735-5)
-- Richardson R, Harper S, Bates LM, Nandi A. The effect of agency on women's mental distress: a prospective cohort study from rural Rajasthan, India. *Social Science & Medicine* 2019;233:47–56. doi:[10.1016/j.socscimed.2019.05.052](https://doi.org/10.1016/j.socscimed.2019.05.052)
-- Richardson R, Schmitz N, Harper S, Nandi A. Development of a tool to measure women's agency in India. *Journal of Human Development and Capabilities* 2019;20:26–53. doi:[10.1080/19452829.2018.1545751](https://doi.org/10.1080/19452829.2018.1545751)
-- Richardson R, Harper S, Schmitz N, Nandi A. The effect of affordable daycare on women's mental health: evidence from a cluster randomized trial in rural India. *Social Science & Medicine* 2018;217:32–41. doi:[10.1016/j.socscimed.2018.09.061](https://doi.org/10.1016/j.socscimed.2018.09.061)
-- Richardson R, Nandi A, et al. Are work demands associated with mental distress? Evidence from women in rural India. *Social Psychiatry and Psychiatric Epidemiology* 2017. doi:[10.1007/s00127-017-1448-z](https://doi.org/10.1007/s00127-017-1448-z)
-
-<!-- TODO(Sam): ported from the live site's "affordabledaycare" page (this is the same project as the summary bullet "Uttam Unnati Study") -- check for more recent publications to add. -->
+::: {#pubs}
+:::

@@ -1,0 +1,17 @@
+---
+title: "Implementation of a Stepped-Wedge Cluster Randomized Design in Routine Public Health Practice: Design and Application for a Tuberculosis (TB) Household Contact Study in a High Burden Area of Lima, Peru"
+author: "Lena Shah, Marlene Rojas, Oscar Mori, Carlos Zamudio, Jay S Kaufman, Larissa Otero, Eduardo Gotuzzo, Carlos Seas, Timothy F Brewer"
+subtitle: "Lena Shah, Marlene Rojas, Oscar Mori, Carlos Zamudio, Jay S Kaufman, Larissa Otero, Eduardo Gotuzzo, Carlos Seas, Timothy F Brewer"
+description: "BMC public health (2015)"
+date: "2015-01-01"
+date-format: "YYYY"
+doi: "10.1186/s12889-015-1883-2"
+categories:
+  - "TB Control in Peru"
+  - "Jay Kaufman"
+citekey: "shah2015"
+---
+
+BACKGROUND: We designed a pragmatic stepped-wedge cluster randomized controlled trial in order to evaluate provider-initiated evaluation of household contacts (HCs) of smear positive tuberculosis (TB) cases within a routine TB program in Lima, Peru. METHODS/DESIGN: National TB program (NTP) officers of San Juan de Lurigancho District (Lima, Peru) and university-based researchers jointly designed a pragmatic stepped-wedge cluster randomized trial design in order to evaluate a planned active case finding (ACF) program for all HCs of smear-positive TB cases in 34 district healthcare centres. Randomization of time to intervention initiation was stratified by health centre TB case rate. The ACF intervention included provider-initiated home visits of all new sputum smear positive TB patients in order to evaluate household contacts for active TB. Active TB was diagnosed using symptom screening, sputum screening, chest x-ray and clinical evaluation. Once initiated, ACF was provided by NTP staff and integrated into the routine DOTS TB program activities. DISCUSSION: This study protocol describes the pragmatic stepped-wedge cluster randomized trial of active household contact evaluations within an NTP. The stepped-wedge design met overlapping needs of local TB programmers and researchers to adequately evaluate the large-scale roll out of a new control program in a TB endemic setting. Multiple planning meetings were required to develop the necessary networks and in order to understand the operations, needs and goals of the NTP staff and researchers collaborating on this project. The advantages and challenges of using this study design in practice and within existing routine TB programs in a middle-income country context are discussed. TRIAL REGISTRATION: ClinicalTrials.gov NCT02174380. Registered 24 Jun 2014.
+
+[View the paper (DOI: 10.1186/s12889-015-1883-2)](https://doi.org/10.1186/s12889-015-1883-2)

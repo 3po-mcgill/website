@@ -59,3 +59,6 @@ rsconnect/
 
 # scratch image working files
 images/_wip_*
+
+# regenerable PubMed pipeline cache (rerun scripts/pubmed/*.R to rebuild)
+scripts/pubmed/data/

@@ -1,0 +1,18 @@
+---
+title: "Impact of Abortion Law Reforms on Health Services and Health Outcomes in Low- and Middle-Income Countries: A Systematic Review"
+author: "Foluso Ishola, U Vivian Ukah, Babatunde Y Alli, Arijit Nandi"
+subtitle: "Foluso Ishola, U Vivian Ukah, Babatunde Y Alli, Arijit Nandi"
+description: "Health policy and planning (2021)"
+date: "2021-01-01"
+date-format: "YYYY"
+doi: "10.1093/heapol/czab069"
+categories:
+  - "Reproductive Health Restrictions"
+  - "Arijit Nandi"
+  - "Foluso Ishola"
+citekey: "ishola2021a"
+---
+
+While restrictive abortion laws still prevail in most low- and middle-income countries (LMICs), many countries have reformed their abortion laws, expanding the grounds on which abortion can be performed legally. However, the implications of these reforms on women's access to and use of health services, as well as their health outcomes, are uncertain. This systematic review aimed to evaluate and synthesize empirical research evidence concerning the effects of abortion law reforms on women's health services and health outcomes in LMICs. We searched Medline, Embase, CINAHL and Web of Science databases, as well as grey literature and reference lists of included studies. We included pre-post and quasi-experimental studies that aimed to estimate the causal effect of a change in abortion law on at least one of four outcomes: (1) use of and access to abortion services, (2) fertility rates, (3) maternal and/or neonatal morbidity and mortality and (4) contraceptive use. We assessed the quality of studies using the quasi-experimental study design series checklist and synthesized evidence through a narrative description. Of the 2796 records identified by our search, we included 13 studies in the review, which covered reforms occurring in Uruguay, Ethiopia, Mexico, Nepal, Chile, Romania, India and Ghana. Studies employed pre-post, interrupted time series, difference-in-differences and synthetic control designs. Legislative reforms from highly restrictive to relatively liberal were associated with reductions in fertility, particularly among women from 20 to 34 years of age, as well as lower maternal mortality. Evidence regarding the impact of abortion reforms on other outcomes, as well as whether effects vary by socioeconomic status, is limited. Further research is required to strengthen the evidence base for informing abortion legislation in LMICs. This review explicitly points to the need for rigorous quasi-experimental studies with sensitivity analyses to assess underlying assumptions. The systematic review was registered in PROSPERO database CRD42019126927.
+
+[View the paper (DOI: 10.1093/heapol/czab069)](https://doi.org/10.1093/heapol/czab069)

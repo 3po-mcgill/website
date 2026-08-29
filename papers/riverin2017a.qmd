@@ -1,0 +1,17 @@
+---
+title: "Team-Based Innovations in Primary Care Delivery in Quebec and Timely Physician Follow-up after Hospital Discharge: A Population-Based Cohort Study"
+author: "Bruno D Riverin, Patricia Li, Ashley I Naimi, Mamadou Diop, Sylvie Provost, Erin Strumpf"
+subtitle: "Bruno D Riverin, Patricia Li, Ashley I Naimi, Mamadou Diop, Sylvie Provost, Erin Strumpf"
+description: "CMAJ open (2017)"
+date: "2017-01-01"
+date-format: "YYYY"
+doi: "10.9778/cmajo.20160059"
+categories:
+  - "Team-Based Primary Care"
+  - "Erin Strumpf"
+citekey: "riverin2017a"
+---
+
+BACKGROUND: Outpatient follow-up has been a key intervention point in addressing gaps in care after hospital discharge. We sought to estimate the association between enrolment in new team-based primary care practices and 30-day postdischarge physician follow-up among older patients and patients with chronic illnesses who were admitted to hospital in Quebec, Canada. METHODS: Patients were selected into this cohort if a primary care physician enrolled them as a "vulnerable patient" between November 2002 and January 2005. Data for this analysis included province-wide health insurance claims for inpatient and outpatient services delivered between November 2002 and January 2009 in Quebec. The primary analysis examined time to the first outpatient postdischarge follow-up service provided by either a primary care physician or a medical specialist. We used marginal structural models to estimate adjusted rates of follow-up with a primary care physician or with a medical specialist by primary care delivery models. RESULTS: We extracted billing data for 312 377 patients that represented 620 656 index admissions for any cause from 2002 to 2009. Rates of 30-day follow-up were 374 visits to primary care physicians and 422 visits to medical specialists per 1000 discharges. Rates of primary care physician follow-up were similar across primary care delivery models, except for patients with very high morbidity; these patients had significantly higher rates of follow-up with a primary care physician if they were enrolled in team-based primary care practices (30-d rate difference [RD] 13.3 more follow-up visits per 1000 discharges, 95% confidence interval [CI] 6.8 to 19.8). Rates of follow-up with a medical specialist were lower among patients enrolled in team-based practices, particularly within 15 days of hospital discharge (15-d RD 25.1 fewer follow-up visits per 1000 discharges, 95% CI 21.1 to 29.1). INTERPRETATION: Our study found lower rates of postdischarge follow-up with a medical specialist among older patients and patients with chronic illness who were enrolled in team-based primary care practices compared with those enrolled in traditional primary care practices. Future research is needed to better understand the role of primary health care service organization in improving acute postdischarge care.
+
+[View the paper (DOI: 10.9778/cmajo.20160059)](https://doi.org/10.9778/cmajo.20160059)

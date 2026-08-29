@@ -1,0 +1,17 @@
+---
+title: "Paid Parental Leave and Family Wellbeing in the Sustainable Development Era"
+author: "Jody Heymann, Aleta R Sprague, Arijit Nandi, Alison Earle, Priya Batra, Adam Schickedanz, Paul J Chung, Amy Raub"
+subtitle: "Jody Heymann, Aleta R Sprague, Arijit Nandi, Alison Earle, Priya Batra, Adam Schickedanz, Paul J Chung, Amy Raub"
+description: "Public health reviews (2017)"
+date: "2017-01-01"
+date-format: "YYYY"
+doi: "10.1186/s40985-017-0067-2"
+categories:
+  - "Paid Family and Medical Leave"
+  - "Arijit Nandi"
+citekey: "heymann2017"
+---
+
+BACKGROUND: The Sustainable development goals (SDGs) have the potential to have a significant impact on maternal and child health through their commitments both to directly addressing health services and to improving factors that form the foundation of social determinants of health. To achieve change at scale, national laws and policies have a critical role to play in implementing the SDGs' commitments. One particular policy that could advance a range of SDGs and importantly improve maternal and infant health is paid parental leave. METHODS: This article analyzes literature on paid leave and related policies relevant to SDG 1 (poverty), SDG 3 (health), SDG 5 (gender equality), SDG 8 (decent work), and SDG 10 (inequality). In addition, this article presents global data on the prevalence of policies in all 193 UN Member States. RESULTS: A review of the literature finds that paid parental leave may support improvements across a range of SDG outcomes relevant to maternal and child health. Across national income levels, paid leave has been associated with lower infant mortality and higher rates of immunizations. In high-income countries, studies have found that paid leave increases exclusive breastfeeding and may improve women's economic outcomes. However, factors including the duration of leave, the wage replacement rate, and whether leave is made available to both parents importantly shape the impacts of paid leave policies. While most countries now offer at least some paid maternal leave, many provide less than the 6 months recommended for exclusive breastfeeding, and only around half as many provide paternal leave. CONCLUSIONS: To accelerate progress on the SDGs' commitments to maternal and child health, we should monitor countries' actions on enacting or strengthening paid leave policies. Further research is needed on the duration, wage replacement rate, and availability of leave before and after birth that would best support both child and parental health outcomes and social determinants of health more broadly. In addition, further work is needed to understand the extent to which paid leave policies extend to the informal economy, where the majority of women and men in low- and middle-income countries work.
+
+[View the paper (DOI: 10.1186/s40985-017-0067-2)](https://doi.org/10.1186/s40985-017-0067-2)

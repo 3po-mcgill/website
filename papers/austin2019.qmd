@@ -1,0 +1,17 @@
+---
+title: "Constructing a Longitudinal Database of Targeted Regulation of Abortion Providers Laws"
+author: "Nichole Austin, Sam Harper"
+subtitle: "Nichole Austin, Sam Harper"
+description: "Health services research (2019)"
+date: "2019-01-01"
+date-format: "YYYY"
+doi: "10.1111/1475-6773.13185"
+categories:
+  - "Reproductive Health Restrictions"
+  - "Sam Harper"
+citekey: "austin2019"
+---
+
+OBJECTIVE: To build a longitudinal state-level database on targeted regulation of abortion providers (TRAP) laws. DATA SOURCES: Primary sources included state websites, Lexis Nexis Quicklaw, and WestlawNext. We used a range of secondary sources to pinpoint policy timing. STUDY DESIGN: This was a state-level review of TRAP shifts from 1973 to present. DATA COLLECTION: We captured data on TRAP policy activity and timing, focusing specifically on ambulatory surgical center (ASC) laws, admitting privilege requirements, and transfer agreements. PRINCIPAL FINDINGS: Twenty-five states had ever enacted an ASC, admitting privilege, or transfer agreement law. Many currently face legal challenges. CONCLUSIONS: Targeted regulation of abortion providers laws are favored by many states as a way to regulate abortion provision. These data can be used to better understand the impact of these laws.
+
+[View the paper (DOI: 10.1111/1475-6773.13185)](https://doi.org/10.1111/1475-6773.13185)

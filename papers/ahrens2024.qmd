@@ -1,0 +1,18 @@
+---
+title: "Paid Family Leave and Prevention of Acute Respiratory Infections in Young Infants"
+author: "Katherine A Ahrens, Teresa Janevic, Erin C Strumpf, Arijit Nandi, Justin R Ortiz, Jennifer A Hutcheon"
+subtitle: "Katherine A Ahrens, Teresa Janevic, Erin C Strumpf, Arijit Nandi, Justin R Ortiz, Jennifer A Hutcheon"
+description: "JAMA pediatrics (2024)"
+date: "2024-01-01"
+date-format: "YYYY"
+doi: "10.1001/jamapediatrics.2024.3184"
+categories:
+  - "Paid Family and Medical Leave"
+  - "Arijit Nandi"
+  - "Erin Strumpf"
+citekey: "ahrens2024"
+---
+
+IMPORTANCE: Acute respiratory tract infections are the leading cause of emergency department visits and hospitalizations in US children, with highest risks in the first 2 months after birth. Out-of-home childcare settings increase the spread of respiratory tract infections. The study team hypothesized that access to state-paid family leave could reduce acute care encounters (hospital admissions or emergency department visits) for respiratory tract infections in young infants by reducing out-of-home childcare transmissions. OBJECTIVE: To determine if the 2018 introduction of paid family leave in New York state reduced acute care encounters for respiratory tract infections in infants 8 weeks or younger. DESIGN, SETTING, AND PARTICIPANTS: This population-based study of acute care encounters took place in New York state and New England control states (Maine, Massachusetts, New Hampshire, Vermont) from October 2015 through February 2020. Participants included infants aged 8 weeks or younger. Controlled time series analysis using Poisson regression was used to estimate the impact of paid family leave on acute care encounters for respiratory tract infections, comparing observed counts during respiratory virus season (October through March) with those predicted in the absence of the policy. Acute care encounters for respiratory tract infections in 1-year-olds (who would not be expected to benefit as directly from the policy) were modeled as a placebo test. INTERVENTION: New York State Paid Family Leave policy, introduced on January 1, 2018, providing 8 weeks of paid leave for eligible parents. MAIN OUTCOMES AND MEASURES: Emergency department visits or hospitalizations with International Statistical Classification of Diseases and Related Health Problems, Tenth Revision (ICD) codes for upper or lower respiratory tract infections or associated symptoms (ie, fever, cough), excluding newborn hospitalizations. The secondary outcome was acute care encounters for respiratory syncytial virus (RSV) bronchiolitis. RESULTS: There were 52 943 acute care encounters for respiratory infection among infants 8 weeks or younger. There were 15 932 encounters that were hospitalizations (30%) and 33 304 of the encounters were paid for by Medicaid (63%). Encounters were 18% lower than predicted (relative percentage change = -17.9; 95% CI, -20.3 to -15.7) after the introduction of paid family leave. RSV encounters were 27.0% lower (95% CI, -30.9 to -23.5) than predicted. Similar reductions were not observed in 1-year-olds (relative percentage change = -1.5; 95% CI, -2.5 to -0.6). CONCLUSIONS: New York state's paid family leave policy was associated with reduced acute care encounters for respiratory tract infections in young infants. These findings may be useful for informing implementation of paid family leave federally and in the states that have not enacted paid family leave policies.
+
+[View the paper (DOI: 10.1001/jamapediatrics.2024.3184)](https://doi.org/10.1001/jamapediatrics.2024.3184)

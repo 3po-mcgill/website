@@ -1,0 +1,17 @@
+---
+title: "Measuring the Mortality Impact of Breast Cancer Screening"
+author: "James A Hanley, Maurice McGregor, Zhihui Liu, Erin C Strumpf, Nandini Dendukuri"
+subtitle: "James A Hanley, Maurice McGregor, Zhihui Liu, Erin C Strumpf, Nandini Dendukuri"
+description: "Canadian journal of public health = Revue canadienne de sante publique (2013)"
+date: "2013-01-01"
+date-format: "YYYY"
+doi: "10.17269/cjph.104.4099"
+categories:
+  - "Cancer Screening Guidelines"
+  - "Erin Strumpf"
+citekey: "hanley2013"
+---
+
+OBJECTIVE: To i) estimate how large the mortality reductions would be if women were offered screening from age 50 until age 69; ii) to do so using the same trials and participation rates considered by the Canadian Task Force; iii) but to be guided in our analyses by the critical differences between cancer screening and therapeutics, by the time-pattern that characterizes the mortality reductions produced by a limited number of screens, and by the year-by-year mortality data in the appropriate segment of follow-up within each trial; and thereby iv) to avoid the serious underestimates that stem from including inappropriate segments of follow-up, i.e., too soon after study entry and too late after discontinuation of screening. METHODS: We focused on yearly mortality rate ratios in the follow-up years where, based on the screening regimen employed, mortality deficits would be expected. Because the regimens differed from trial to trial, we did not aggregate the yearly data across trials. To avoid statistical extremes arising from the small numbers of yearly deaths in each trial, we calculated rate ratios for 3-year moving windows. RESULTS: We were able to extract year-specific data from the reports of five of the trials. The data are limited for the most part by the few rounds of screening. Nevertheless, they suggest that screening from age 50 until age 69 would, at each age from 55 to 74, result in breast cancer mortality reductions much larger than the estimate of 21% that the Canadian Task Force report is based on. DISCUSSION: By ignoring key features of cancer screening, several of the contemporary analyses have seriously underestimated the impact to be expected from such a program of breast cancer screening.
+
+[View the paper (DOI: 10.17269/cjph.104.4099)](https://doi.org/10.17269/cjph.104.4099)

@@ -1,0 +1,17 @@
+---
+title: "Innovative and Diverse Strategies toward Primary Health Care Reform: Lessons Learned from the Canadian Experience"
+author: "Erin Strumpf, Jean-Frédéric Levesque, Natalie Coyle, Brian Hutchison, Marsha Barnes, Robert J Wedel"
+subtitle: "Erin Strumpf, Jean-Frédéric Levesque, Natalie Coyle, Brian Hutchison, Marsha Barnes, Robert J Wedel"
+description: "Journal of the American Board of Family Medicine : JABFM (2012)"
+date: "2012-01-01"
+date-format: "YYYY"
+doi: "10.3122/jabfm.2012.02.110215"
+categories:
+  - "Team-Based Primary Care"
+  - "Erin Strumpf"
+citekey: "strumpf2012"
+---
+
+INTRODUCTION: In the last decade, Canadian provincial and territorial health systems have taken diverse approaches to strengthening primary care delivery. Although the Canadian and US systems differ in significant ways, important commonalities include the organization of care delivery, core principles guiding primary care reform, and some degree of provincial/state autonomy. This suggests that Canadian experiences, which employed a variety of tools, strategies, and policies, may be informative for US efforts to improve primary care. INNOVATIONS: The range of primary care reform initiatives implemented across Canada target organizational infrastructure, provider payment, health care workforce, and quality and safety. Primary care teams and networks in which multiple physicians work in concert with other providers have become widespread in some provinces; they vary on a number of dimensions, including physician payment, incorporation of other providers, and formal enrolment of patients. Family medicine is attracting more recent medical school graduates, a trend likely affected by new physician payment models, increases in the number of primary care providers, and efforts to better integrate nonphysician providers into clinical practice. Efforts to integrate electronic medical records into practice and pursue quality improvement strategies are gaining ground in some provinces. CONCLUSIONS: Canadian primary care reform initiatives rely on voluntary participation, incremental change, and diverse models, encouraging engagement and collaboration from a range of stakeholders including patients, providers, and policymakers. Cross-country collaboration in evaluating and translating Canada's primary care reform efforts are likely to yield important lessons for the US experience.
+
+[View the paper (DOI: 10.3122/jabfm.2012.02.110215)](https://doi.org/10.3122/jabfm.2012.02.110215)

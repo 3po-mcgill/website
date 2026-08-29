@@ -1,0 +1,17 @@
+---
+title: "The Effect of Enrolment Policies on Patient Affiliation to a Family Physician: A Quasi-Experimental Evaluation in Canada"
+author: "Caroline King, M Ruth Lavergne, Kimberlyn McGrail, Erin Strumpf"
+subtitle: "Caroline King, M Ruth Lavergne, Kimberlyn McGrail, Erin Strumpf"
+description: "Health policy (Amsterdam, Netherlands) (2025)"
+date: "2025-01-01"
+date-format: "YYYY"
+doi: "10.1016/j.healthpol.2025.105313"
+categories:
+  - "Patient Enrolment with General Practitioners"
+  - "Erin Strumpf"
+citekey: "king2025"
+---
+
+Affiliation, defined as having a usual source of care, revealed by patterns of repeated interactions between the patient and a clinician over time, can influence patients' care experience, continuity of care and health outcomes. Many jurisdictions implement primary care enrolment policies, with the motivation to increase affiliation and thereby improve downstream patient outcomes. However, there is little evidence on the impacts of these policies on patient-physician affiliation. Using health administrative data, we evaluated the population-level effects of two policies that encourage primary care enrolment on affiliation in Quebec, Canada. We used quasi-experimental study designs (difference-in-difference and interrupted-time-series) to estimate changes in affiliation that could be attributed to the introduction of these policies. The 2003 policy targeted the enrolment of elderly and/or chronically ill patients, whereas the 2009 policy targeted the general population. We used three measures of patient-physician affiliation: dichotomous and continuous usual provider continuity, and the Reporting a Regular Medical Doctor (RRMD) index. Our analyses for both policies did not yield substantively important changes in our outcomes at the population level. Our effect estimates for both policies were stable under several robustness checks specific to each method. Our results suggest that policies that encourage enrolment do not, on their own, have an impact on patient-physician affiliation. If enrolment policies are not sufficient to increase patient-physician affiliation, further research is needed to understand the factors that influence both affiliation and other downstream outcomes.
+
+[View the paper (DOI: 10.1016/j.healthpol.2025.105313)](https://doi.org/10.1016/j.healthpol.2025.105313)

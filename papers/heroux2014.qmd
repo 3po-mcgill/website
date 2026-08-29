@@ -1,0 +1,17 @@
+---
+title: "Marginal Structural Models for Skewed Outcomes: Identifying Causal Relationships in Health Care Utilization"
+author: "Julie Héroux, Erica E M Moodie, Erin Strumpf, Natalie Coyle, Pierre Tousignant, Mamadou Diop"
+subtitle: "Julie Héroux, Erica E M Moodie, Erin Strumpf, Natalie Coyle, Pierre Tousignant, Mamadou Diop"
+description: "Statistics in medicine (2014)"
+date: "2014-01-01"
+date-format: "YYYY"
+doi: "10.1002/sim.6020"
+categories:
+  - "Team-Based Primary Care"
+  - "Erin Strumpf"
+citekey: "heroux2014"
+---
+
+Evaluating the impacts of clinical or policy interventions on health care utilization requires addressing methodological challenges for causal inference while also analyzing highly skewed data. We examine the impact of registering with a Family Medicine Group, an integrated primary care model in Quebec, on hospitalization and emergency department visits using propensity scores to adjust for baseline characteristics and marginal structural models to account for time-varying exposures. We also evaluate the performance of different marginal structural generalized linear models in the presence of highly skewed data and conduct a simulation study to determine the robustness of alternative generalized linear models to distributional model mis-specification. Although the simulations found that the zero-inflated Poisson likelihood performed the best overall, the negative binomial likelihood gave the best fit for both outcomes in the real dataset. Our results suggest that registration to a Family Medicine Group for all 3 years caused a small reduction in the number of emergency room visits and no significant change in the number of hospitalizations in the final year.
+
+[View the paper (DOI: 10.1002/sim.6020)](https://doi.org/10.1002/sim.6020)

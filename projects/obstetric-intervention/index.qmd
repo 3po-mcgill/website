@@ -2,8 +2,21 @@
 title: "Obstetric Intervention in Childbirth"
 category: "Evaluation of Clinical Interventions"
 page-layout: full
+listing:
+  id: pubs
+  contents: "../../papers/*.qmd"
+  include:
+    categories: "Obstetric Intervention in Childbirth"
+  type: default
+  sort: "date desc"
+  fields: [title, subtitle, description]
 ---
 
 Using natural experiments and quasi-experimental designs, this project examines the risks, benefits, and costs of cesarean delivery and labor induction.
 
 <!-- TODO(Sam): this is still just the one-line summary from the old "our-impact" page -- no dedicated project page existed on the live site to port. Expand with methods, data, and publications when available. -->
+
+## Related Publications
+
+::: {#pubs}
+:::

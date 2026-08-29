@@ -3,6 +3,14 @@ title: "Paid Family and Medical Leave"
 category: "Policy Evaluation"
 image: featured.png
 page-layout: full
+listing:
+  id: pubs
+  contents: "../../papers/*.qmd"
+  include:
+    categories: "Paid Family and Medical Leave"
+  type: default
+  sort: "date desc"
+  fields: [title, subtitle, description]
 ---
 
 ![](featured.png)
@@ -13,9 +21,7 @@ From a population health perspective, paid leave can shape health across the lif
 
 This project examines paid leave policies in the United States and across the OECD. Work to date has assessed the health effects of paid parental leave in California and New Jersey on infants, and the impact of paid medical and adult-care leave on employment across European OECD countries.
 
-## Publications
+## Related Publications
 
-- Jahagirdar D, Dimitris M, Strumpf E, Kaufman J, Harper S, Heymann J, Atabay E, Vincent I, Nandi A. Balancing work and care: The effect of paid adult medical leave policies on employment in Europe. *Journal of Social Policy* 2020;1–17. doi:[10.1017/S0047279420000264](https://doi.org/10.1017/S0047279420000264)
-- Nandi A, Jahagirdar D, Dimitris MC, et al. The impact of parental and medical leave policies on socioeconomic and health outcomes in OECD countries: A systematic review of the empirical literature. *The Milbank Quarterly* 2018. doi:[10.1111/1468-0009.12340](https://doi.org/10.1111/1468-0009.12340)
-
-<!-- TODO(Sam): ported from the live site's "paid-leave-1" page -- check for more recent publications to add. -->
+::: {#pubs}
+:::

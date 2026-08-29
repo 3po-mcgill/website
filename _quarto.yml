@@ -1,6 +1,10 @@
 project:
   type: website
   output-dir: _site
+  render:
+    - "*.qmd"
+    - "**/*.qmd"
+    - "!scripts/"
 
 website:
   title: "3PO"
@@ -18,6 +22,8 @@ website:
         text: People
       - href: projects/index.qmd
         text: Projects
+      - href: papers/index.qmd
+        text: Publications
       - href: work-with-us.qmd
         text: Work With Us
       - href: contact.qmd

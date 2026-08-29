@@ -3,6 +3,14 @@ title: "TAMANI: Tanzania Maternal Health"
 category: "Program Evaluation"
 image: featured.png
 page-layout: full
+listing:
+  id: pubs
+  contents: "../../papers/*.qmd"
+  include:
+    categories: "TAMANI: Tanzania Maternal Health"
+  type: default
+  sort: "date desc"
+  fields: [title, subtitle, description]
 ---
 
 ![](featured.png)
@@ -12,3 +20,8 @@ The Tabora Maternal Newborn Health Initiative (TAMANI) is a $12.5 million CAD pr
 TAMANI is a partnership between CARE, the Society of Obstetricians and Gynaecologists of Canada (SOGC), the Association of Gynaecologists and Obstetricians of Tanzania (AGOTA), the Canadian Society for International Health (CSIH), McGill University's Institute for Health & Social Policy, and the Government of Tanzania. The project is funded by the Government of Canada and CARE, and ran as a five-year project from January 2017 to December 2021.
 
 <!-- TODO(Sam): ported from the live site's "tabora-maternal-newborn-health-initiative" page -- the original also linked a downloadable Project Brief PDF; worth re-adding if you have that file. -->
+
+## Related Publications
+
+::: {#pubs}
+:::

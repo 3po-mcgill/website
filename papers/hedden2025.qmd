@@ -1,0 +1,17 @@
+---
+title: "Informing Family Physician Payment Reform in Canada: Protocol for a Cross-Provincial, Multimethod Study"
+author: "Lindsay Hedden, Agnes Grudniewicz, Alan Katz, M Ruth Lavergne, Ted McDonald, David Rudoler, Nichole Austin, Gayle Halas, Sarah Spencer, Rachel Thelen, Maria Mathews, Rita McCracken, Kimberlyn McGrail, Hugh Shiplett, Erin C Strumpf"
+subtitle: "Lindsay Hedden, Agnes Grudniewicz, Alan Katz, M Ruth Lavergne, Ted McDonald, David Rudoler, Nichole Austin, Gayle Halas, Sarah Spencer, Rachel Thelen, Maria Mathews, Rita McCracken, Kimberlyn McGrail, Hugh Shiplett, Erin C Strumpf"
+description: "BMJ open (2025)"
+date: "2025-01-01"
+date-format: "YYYY"
+doi: "10.1136/bmjopen-2025-103894"
+categories:
+  - "Patient Enrolment with General Practitioners"
+  - "Erin Strumpf"
+citekey: "hedden2025"
+---
+
+BACKGROUND: Amid growing concerns about primary care accessibility and the need to support longitudinal, community-based models of care, Canadian provinces have implemented major reforms to how family physicians are paid. These models share objectives of making longitudinal, community-based family practice more attractive and, to some degree, addressing long-standing disparities in pay between family medicine and other specialties. These new remuneration models require robust evaluation to guide improvements, future investments and planning. METHODS AND ANALYSIS: We will conduct a multimethod study to explore physician perceptions and outcomes of these new models. First, we will complete semi-structured interviews with family physicians in British Columbia, Manitoba and Nova Scotia (provinces where a new blended compensation model has been introduced). Interviews will explore family physicians' motivations for moving onto the blended compensation model; how the model has impacted their practice, administrative burden, visit length, capacity, changes to care coordination; and other areas of interest. Second, using provincial and national administrative datasets, we will assess the impact of these payment reforms on service volume, attachment/enrolment, continuity of care, and costs. ETHICS AND DISSEMINATION: We have obtained cross-jurisdictional ethics approvals from Research Ethics British Columbia for the qualitative components and Nova Scotia Health for the quantitative components of this research. Harmonised ethics approvals have been obtained from additional institutions across all study regions. We will create summaries of findings of provincial and cross-provincial analyses and share them with relevant policymakers, physician associations and study participants. Our dissemination will also include traditional publications such as peer-reviewed articles, commentaries/editorials, and academic conferences.
+
+[View the paper (DOI: 10.1136/bmjopen-2025-103894)](https://doi.org/10.1136/bmjopen-2025-103894)

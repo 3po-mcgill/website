@@ -1,0 +1,16 @@
+---
+title: "Authors' Reply Re: Maternal and Neonatal Outcomes after Implementation of a Hospital Policy to Limit Low-Risk Planned Caesarean Deliveries before 39 Weeks of Gestation: An Interrupted Time-Series Analysis"
+author: "Jennifer Hutcheon, Erin Strumpf, Sam Harper, Ellen Giesbrecht"
+subtitle: "Jennifer Hutcheon, Erin Strumpf, Sam Harper, Ellen Giesbrecht"
+description: "BJOG : an international journal of obstetrics and gynaecology (2016)"
+date: "2016-01-01"
+date-format: "YYYY"
+doi: "10.1111/1471-0528.13772"
+categories:
+  - "Obstetric Intervention in Childbirth"
+  - "Erin Strumpf"
+  - "Sam Harper"
+citekey: "hutcheon2016"
+---
+
+[View the paper (DOI: 10.1111/1471-0528.13772)](https://doi.org/10.1111/1471-0528.13772)

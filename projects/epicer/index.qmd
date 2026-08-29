@@ -3,6 +3,14 @@ title: "EPICER"
 subtitle: "Evaluating the Policy Impact of Childhood Education Reforms"
 category: "Policy Evaluation"
 page-layout: full
+listing:
+  id: pubs
+  contents: "../../papers/*.qmd"
+  include:
+    categories: "EPICER"
+  type: default
+  sort: "date desc"
+  fields: [title, subtitle, description]
 ---
 
 Research in early childhood development shows that high-quality early childhood education and care (ECEC) can support the development of children's cognitive skills, and that the early-life environment shapes brain development and the formation of socio-emotional and behavioral skills. The provision of quality ECEC is increasingly viewed as one of the most cost-effective mechanisms for improving health, well-being, and human capital over the life course, and was enshrined as a United Nations Sustainable Development Goal.
@@ -21,3 +29,8 @@ This research is supported by a grant from the Social Sciences and Humanities Re
 - **[Seungmi Yang](../../people/yang-seungmi/index.qmd)** — Assistant Professor, Department of Epidemiology, Biostatistics and Occupational Health, McGill University.
 
 <!-- TODO(Sam): ported from the live site's "epicer" page, which wasn't in the summary bullet list on the old "our-impact" page -- confirm this should be a separate project rather than folded into PROSPERED, and check whether it's still active/should note a status. -->
+
+## Related Publications
+
+::: {#pubs}
+:::

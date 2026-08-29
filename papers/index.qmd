@@ -1,0 +1,181 @@
+---
+title: "Publications"
+page-layout: full
+toc: true
+toc-title: "Projects"
+listing:
+  - id: pubs-quebec-daycare
+    contents: "*.qmd"
+    include:
+      categories: "Evaluating Quebec Childcare Policy"
+    type: default
+    sort: "date desc"
+    fields: [title, subtitle, description]
+  - id: pubs-paid-leave
+    contents: "*.qmd"
+    include:
+      categories: "Paid Family and Medical Leave"
+    type: default
+    sort: "date desc"
+    fields: [title, subtitle, description]
+  - id: pubs-prospered
+    contents: "*.qmd"
+    include:
+      categories: "PROSPERED Project"
+    type: default
+    sort: "date desc"
+    fields: [title, subtitle, description]
+  - id: pubs-seatbelt-laws
+    contents: "*.qmd"
+    include:
+      categories: "Seat Belt Laws and Inequality"
+    type: default
+    sort: "date desc"
+    fields: [title, subtitle, description]
+  - id: pubs-gp-enrolment
+    contents: "*.qmd"
+    include:
+      categories: "Patient Enrolment with General Practitioners"
+    type: default
+    sort: "date desc"
+    fields: [title, subtitle, description]
+  - id: pubs-reproductive-health
+    contents: "*.qmd"
+    include:
+      categories: "Reproductive Health Restrictions"
+    type: default
+    sort: "date desc"
+    fields: [title, subtitle, description]
+  - id: pubs-hpv-vaccination
+    contents: "*.qmd"
+    include:
+      categories: "Ontario's HPV Vaccination Program"
+    type: default
+    sort: "date desc"
+    fields: [title, subtitle, description]
+  - id: pubs-tb-control-peru
+    contents: "*.qmd"
+    include:
+      categories: "TB Control in Peru"
+    type: default
+    sort: "date desc"
+    fields: [title, subtitle, description]
+  - id: pubs-tamani
+    contents: "*.qmd"
+    include:
+      categories: "TAMANI: Tanzania Maternal Health"
+    type: default
+    sort: "date desc"
+    fields: [title, subtitle, description]
+  - id: pubs-team-based-primary-care
+    contents: "*.qmd"
+    include:
+      categories: "Team-Based Primary Care"
+    type: default
+    sort: "date desc"
+    fields: [title, subtitle, description]
+  - id: pubs-uttam-unnati
+    contents: "*.qmd"
+    include:
+      categories: "Uttam Unnati Study"
+    type: default
+    sort: "date desc"
+    fields: [title, subtitle, description]
+  - id: pubs-obstetric-intervention
+    contents: "*.qmd"
+    include:
+      categories: "Obstetric Intervention in Childbirth"
+    type: default
+    sort: "date desc"
+    fields: [title, subtitle, description]
+  - id: pubs-cancer-screening
+    contents: "*.qmd"
+    include:
+      categories: "Cancer Screening Guidelines"
+    type: default
+    sort: "date desc"
+    fields: [title, subtitle, description]
+  - id: pubs-clinical-other
+    contents: "*.qmd"
+    include:
+      categories: "Evaluation of Clinical Interventions (other)"
+    type: default
+    sort: "date desc"
+    fields: [title, subtitle, description]
+---
+
+Publications from 3PO's research projects, drawn from the [3PO Zotero group library](https://www.zotero.org/groups/3po).
+
+## Evaluating Quebec Childcare Policy
+
+::: {#pubs-quebec-daycare}
+:::
+
+## Paid Family and Medical Leave
+
+::: {#pubs-paid-leave}
+:::
+
+## PROSPERED Project
+
+::: {#pubs-prospered}
+:::
+
+## Seat Belt Laws and Inequality
+
+::: {#pubs-seatbelt-laws}
+:::
+
+## Patient Enrolment with General Practitioners
+
+::: {#pubs-gp-enrolment}
+:::
+
+## Reproductive Health Restrictions
+
+::: {#pubs-reproductive-health}
+:::
+
+## Ontario's HPV Vaccination Program
+
+::: {#pubs-hpv-vaccination}
+:::
+
+## TB Control in Peru
+
+::: {#pubs-tb-control-peru}
+:::
+
+## TAMANI: Tanzania Maternal Health
+
+::: {#pubs-tamani}
+:::
+
+## Team-Based Primary Care
+
+::: {#pubs-team-based-primary-care}
+:::
+
+## Uttam Unnati Study
+
+::: {#pubs-uttam-unnati}
+:::
+
+## Obstetric Intervention in Childbirth
+
+::: {#pubs-obstetric-intervention}
+:::
+
+## Cancer Screening Guidelines
+
+::: {#pubs-cancer-screening}
+:::
+
+## Other Clinical Interventions
+
+<!-- TODO(Sam): this cluster (Harper/Strumpf/Hutcheon's regression-discontinuity
+work on antenatal corticosteroid thresholds) doesn't have a dedicated project
+page yet -- consider giving it one under projects/, or folding it elsewhere. -->
+
+::: {#pubs-clinical-other}
+:::

@@ -1,0 +1,17 @@
+---
+title: "Explaining Primary Care Physicians' Decision to Quit Patient-Centered Medical Homes: Evidence from Quebec, Canada"
+author: "Mehdi Ammi, Mamadou Diop, Erin Strumpf"
+subtitle: "Mehdi Ammi, Mamadou Diop, Erin Strumpf"
+description: "Health services research (2019)"
+date: "2019-01-01"
+date-format: "YYYY"
+doi: "10.1111/1475-6773.13120"
+categories:
+  - "Team-Based Primary Care"
+  - "Erin Strumpf"
+citekey: "ammi2019"
+---
+
+OBJECTIVE: To examine the factors explaining primary care physicians' (PCPs) decision to leave patient-centered medical homes (PCMHs). DATA SOURCES: Five-year longitudinal data on all the 906 PCPs who joined a PCMH in the Canadian province of Quebec, known there as a Family Medicine Group. STUDY DESIGN: We use fixed-effects and random-effects logit models, with a variety of regression specifications and various subsamples. In addition to these models, we examine the robustness of our results using survival analysis, one lag in the regressions and focusing on a matched sample of quitters and stayers. DATA COLLECTION/EXTRACTION METHODS: We extract information from Quebec's universal health insurer billing data on all the PCPs who joined a PCMH between 2003 and 2005, supplemented by information on their elderly and chronically ill patients. PRINCIPAL FINDINGS: About 17 percent of PCPs leave PCMHs within 5 years of follow-up. Physicians' demographics have little influence. However, those with more complex patients and higher revenues are less likely to leave the medical homes. These findings are robust across a variety of specifications. CONCLUSION: As expected, higher revenue favors retention. Importantly, our results suggest that PCMH may provide appropriate support to physicians dealing with complex patients.
+
+[View the paper (DOI: 10.1111/1475-6773.13120)](https://doi.org/10.1111/1475-6773.13120)

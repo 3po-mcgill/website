@@ -1,0 +1,18 @@
+---
+title: "Inter-Institutional Variation in Use of Caesarean Delivery for Labour Dystocia"
+author: "Corinne A Riddell, Jennifer A Hutcheon, Erin C Strumpf, Haim A Abenhaim, Jay S Kaufman"
+subtitle: "Corinne A Riddell, Jennifer A Hutcheon, Erin C Strumpf, Haim A Abenhaim, Jay S Kaufman"
+description: "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC (2017)"
+date: "2017-01-01"
+date-format: "YYYY"
+doi: "10.1016/j.jogc.2017.05.003"
+categories:
+  - "Obstetric Intervention in Childbirth"
+  - "Erin Strumpf"
+  - "Jay Kaufman"
+citekey: "riddell2017"
+---
+
+OBJECTIVE: To establish the degree of variation across hospitals in the use of Caesarean delivery for the indication of labour dystocia before and after accounting for maternal, fetal, and hospital characteristics. METHODS: This study was a retrospective, population-based cohort study of nulliparous women delivering term singletons in cephalic position following labour. Delivery visits were extracted from three provincial perinatal registries in the Canadian provinces of Ontario, Alberta, and British Columbia, from 2008-2012. Crude hospital-specific rates of Caesarean delivery for labour dystocia were reported, and these rates were then stabilized to account for hospitals with low delivery volumes. Rates were then adjusted for maternal, fetal, and hospital characteristics using hierarchical logistic regression. RESULTS: Among 403 205 women delivering at 170 hospitals, the overall Caesarean delivery rate was 21.0%, and the rate of Caesarean delivery for labour dystocia was 12.7%, indicating that 60% of all Caesarean deliveries were performed in part for this indication. The middle 95% of hospitals had Caesarean delivery rates for labour dystocia ranging from 4.5% to 24.7%. Differences in maternal case mix and hospital characteristics explained only a small proportion of this variation (95% central range 6.3%-21.7%). CONCLUSION: Considerable inter-hospital variation in rates of Caesarean delivery for labour dystocia remained after accounting for differences in maternal and hospital factors. Reporting systems that monitor variation in inter-institutional rates should incorporate stabilization and adjustment for case-mix differences and consider indication-specific rates of Caesarean delivery to more fairly compare hospital performance and better target interventions to reduce Caesarean delivery for specific indications.
+
+[View the paper (DOI: 10.1016/j.jogc.2017.05.003)](https://doi.org/10.1016/j.jogc.2017.05.003)

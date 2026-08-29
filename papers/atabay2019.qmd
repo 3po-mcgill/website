@@ -1,0 +1,15 @@
+---
+title: "Data Resource Profile: PROSPERED Longitudinal Social Policy Databases"
+author: "Efe Atabay, Ilona Vincent, Amy Raub, Jody Heymann, Arijit Nandi"
+subtitle: "Efe Atabay, Ilona Vincent, Amy Raub, Jody Heymann, Arijit Nandi"
+description: "International journal of epidemiology (2019)"
+date: "2019-01-01"
+date-format: "YYYY"
+doi: "10.1093/ije/dyz153"
+categories:
+  - "PROSPERED Project"
+  - "Arijit Nandi"
+citekey: "atabay2019"
+---
+
+[View the paper (DOI: 10.1093/ije/dyz153)](https://doi.org/10.1093/ije/dyz153)

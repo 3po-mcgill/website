@@ -1,0 +1,18 @@
+---
+title: "Impact of Abortion Law Reforms on Women's Health Services and Outcomes: A Systematic Review Protocol"
+author: "Foluso Ishola, U Vivian Ukah, Arijit Nandi"
+subtitle: "Foluso Ishola, U Vivian Ukah, Arijit Nandi"
+description: "Systematic reviews (2021)"
+date: "2021-01-01"
+date-format: "YYYY"
+doi: "10.1186/s13643-021-01739-w"
+categories:
+  - "Reproductive Health Restrictions"
+  - "Arijit Nandi"
+  - "Foluso Ishola"
+citekey: "ishola2021"
+---
+
+BACKGROUND: A country's abortion law is a key component in determining the enabling environment for safe abortion. While restrictive abortion laws still prevail in most low- and middle-income countries (LMICs), many countries have reformed their abortion laws, with the majority of them moving away from an absolute ban. However, the implications of these reforms on women's access to and use of health services, as well as their health outcomes, is uncertain. First, there are methodological challenges to the evaluation of abortion laws, since these changes are not exogenous. Second, extant evaluations may be limited in terms of their generalizability, given variation in reforms across the abortion legality spectrum and differences in levels of implementation and enforcement cross-nationally. This systematic review aims to address this gap. Our aim is to systematically collect, evaluate, and synthesize empirical research evidence concerning the impact of abortion law reforms on women's health services and outcomes in LMICs. METHODS: We will conduct a systematic review of the peer-reviewed literature on changes in abortion laws and women's health services and outcomes in LMICs. We will search Medline, Embase, CINAHL, and Web of Science databases, as well as grey literature and reference lists of included studies for further relevant literature. As our goal is to draw inference on the impact of abortion law reforms, we will include quasi-experimental studies examining the impact of change in abortion laws on at least one of our outcomes of interest. We will assess the methodological quality of studies using the quasi-experimental study designs series checklist. Due to anticipated heterogeneity in policy changes, outcomes, and study designs, we will synthesize results through a narrative description. DISCUSSION: This review will systematically appraise and synthesize the research evidence on the impact of abortion law reforms on women's health services and outcomes in LMICs. We will examine the effect of legislative reforms and investigate the conditions that might contribute to heterogeneous effects, including whether specific groups of women are differentially affected by abortion law reforms. We will discuss gaps and future directions for research. Findings from this review could provide evidence on emerging strategies to influence policy reforms, implement abortion services and scale up accessibility. SYSTEMATIC REVIEW REGISTRATION: PROSPERO CRD42019126927.
+
+[View the paper (DOI: 10.1186/s13643-021-01739-w)](https://doi.org/10.1186/s13643-021-01739-w)

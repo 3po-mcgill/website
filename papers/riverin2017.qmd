@@ -1,0 +1,17 @@
+---
+title: "Team-Based versus Traditional Primary Care Models and Short-Term Outcomes after Hospital Discharge"
+author: "Bruno D Riverin, Patricia Li, Ashley I Naimi, Erin Strumpf"
+subtitle: "Bruno D Riverin, Patricia Li, Ashley I Naimi, Erin Strumpf"
+description: "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne (2017)"
+date: "2017-01-01"
+date-format: "YYYY"
+doi: "10.1503/cmaj.160427"
+categories:
+  - "Team-Based Primary Care"
+  - "Erin Strumpf"
+citekey: "riverin2017"
+---
+
+BACKGROUND: Strategies to reduce hospital readmission have been studied mainly at the local level. We assessed associations between population-wide policies supporting team-based primary care delivery models and short-term outcomes after hospital discharge. METHODS: We extracted claims data on hospital admissions for any cause from 2002 to 2009 in the province of Quebec. We included older or chronically ill patients enrolled in team-based or traditional primary care practices. Outcomes were rates of readmission, emergency department visits and mortality in the 90 days following hospital discharge. We used inverse probability weighting to balance exposure groups on covariates and used marginal structural survival models to estimate rate differences and hazard ratios. RESULTS: We included 620 656 index admissions involving 312 377 patients. Readmission rates at any point in the 90-day post-discharge period were similar between primary care models. Patients enrolled in team-based primary care practices had lower 30-day rates of emergency department visits not associated with readmission (adjusted difference 7.5 per 1000 discharges, 95% confidence interval [CI] 4.2 to 10.8) and lower 30-day mortality (adjusted difference 3.8 deaths per 1000 discharges, 95% CI 1.7 to 5.9). The 30-day difference for mortality differed according to morbidity level (moderate morbidity: 1.0 fewer deaths per 1000 discharges in team-based practices, 95% CI 0.3 more to 2.3 fewer deaths; very high morbidity: 4.2 fewer deaths per 1000 discharges, 95% CI 3.0 to 5.3; p < 0.001). INTERPRETATION: Our study showed that enrolment in the newer team-based primary care practices was associated with lower rates of postdischarge emergency department visits and death. We did not observe differences in readmission rates, which suggests that more targeted or intensive efforts may be needed to affect this outcome.
+
+[View the paper (DOI: 10.1503/cmaj.160427)](https://doi.org/10.1503/cmaj.160427)

@@ -2,8 +2,21 @@
 title: "TB Control in Peru"
 category: "Program Evaluation"
 page-layout: full
+listing:
+  id: pubs
+  contents: "../../papers/*.qmd"
+  include:
+    categories: "TB Control in Peru"
+  type: default
+  sort: "date desc"
+  fields: [title, subtitle, description]
 ---
 
 A randomized stepped-wedge trial evaluating active case-finding for tuberculosis among household contacts of TB patients in Peru.
 
 <!-- TODO(Sam): this is still just the one-line summary from the old "our-impact" page -- no dedicated project page existed on the live site to port. Expand with methods, data, and publications when available. -->
+
+## Related Publications
+
+::: {#pubs}
+:::

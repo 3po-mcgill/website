@@ -2,8 +2,21 @@
 title: "Ontario's HPV Vaccination Program"
 category: "Program Evaluation"
 page-layout: full
+listing:
+  id: pubs
+  contents: "../../papers/*.qmd"
+  include:
+    categories: "Ontario's HPV Vaccination Program"
+  type: default
+  sort: "date desc"
+  fields: [title, subtitle, description]
 ---
 
 Completed research assessing the population-level clinical and behavioural outcomes of Ontario's school-based adolescent HPV vaccination campaign.
 
 <!-- TODO(Sam): this is still just the one-line summary from the old "our-impact" page -- no dedicated project page existed on the live site to port. Expand with methods, data, and publications when available. -->
+
+## Related Publications
+
+::: {#pubs}
+:::

@@ -2,8 +2,21 @@
 title: "Patient Enrolment with General Practitioners"
 category: "Policy Evaluation"
 page-layout: full
+listing:
+  id: pubs
+  contents: "../../papers/*.qmd"
+  include:
+    categories: "Patient Enrolment with General Practitioners"
+  type: default
+  sort: "date desc"
+  fields: [title, subtitle, description]
 ---
 
 A comparative study of Quebec and British Columbia examining how formally registering patients with a family doctor affects the continuity, quality, and accessibility of the care they receive.
 
 <!-- TODO(Sam): this is still just the one-line summary from the old "our-impact" page -- no dedicated project page existed on the live site to port. Expand with methods, data, and publications when available. -->
+
+## Related Publications
+
+::: {#pubs}
+:::

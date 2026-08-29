@@ -1,0 +1,17 @@
+---
+title: "Comparing Public Policies Impacting Prescribing and Medication Management in Primary Care in Two Canadian Provinces"
+author: "Sara Allin, Elisabeth Martin, David Rudoler, Michael Church Carson, Agnes Grudniewicz, Sydney Jopling, Erin Strumpf"
+subtitle: "Sara Allin, Elisabeth Martin, David Rudoler, Michael Church Carson, Agnes Grudniewicz, Sydney Jopling, Erin Strumpf"
+description: "Health policy (Amsterdam, Netherlands) (2021)"
+date: "2021-01-01"
+date-format: "YYYY"
+doi: "10.1016/j.healthpol.2021.06.002"
+categories:
+  - "Team-Based Primary Care"
+  - "Erin Strumpf"
+citekey: "allin2021"
+---
+
+The challenges of polypharmacy and inappropriate prescribing are recognized internationally. This study synthesizes and compares the policies related to these issues introduced in Canada's two most populous provinces - Ontario and Quebec - over the first two decades of the 21st century. Drawing on policy documents and consultations with experts, we found that while medication management to address polypharmacy and inappropriate prescribing has not been an explicit and consistent policy target in either province, some policy changes sought to directly or indirectly impact medication management. These changes include the introduction of primary care teams that include pharmacists, the introduction of a medication review performed by pharmacists (in Ontario), increased emphasis on quality improvement with some attention to potentially inappropriate medications (specifically opioids in Ontario), and investments in information technology to improve communication across providers and move toward electronic prescribing to improve medication safety and appropriateness. Despite growing evidence of the problem of polypharmacy and inappropriate prescribing, there has been limited policy attention targeting these problems directly, and policy changes with potential to improve prescribing and medication management may not have been fully realized. Further research to evaluate the impact of these changes on provider behaviours, and on patient outcomes, warrants attention.
+
+[View the paper (DOI: 10.1016/j.healthpol.2021.06.002)](https://doi.org/10.1016/j.healthpol.2021.06.002)

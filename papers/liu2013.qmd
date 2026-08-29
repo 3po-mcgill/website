@@ -1,0 +1,17 @@
+---
+title: "Projecting the Yearly Mortality Reductions Due to a Cancer Screening Programme"
+author: "Zhihui Amy Liu, James A Hanley, Erin C Strumpf"
+subtitle: "Zhihui Amy Liu, James A Hanley, Erin C Strumpf"
+description: "Journal of medical screening (2013)"
+date: "2013-01-01"
+date-format: "YYYY"
+doi: "10.1177/0969141313504088"
+categories:
+  - "Cancer Screening Guidelines"
+  - "Erin Strumpf"
+citekey: "liu2013"
+---
+
+The decision on whether to implement a 20-year screening programme for a cancer requires weighing the harms and costs against the health benefits (such as the number of cancer deaths averted every year). The evidence of the benefits is often based on a single-number summary, such as the mortality reduction over the entire follow-up time in a single trial, or an average of such one-number measures from a meta-analysis of several trials. There are several problems associated with using the traditional one-number summaries from trials to deduce the yearly mortality reductions expected from a sustained screening programme. We here propose using a rate ratio curve, and its complement (a mortality reduction curve), to address the mortality impact (timing, magnitude, and duration) of a screening programme. This curve is easy to interpret, as it shows when mortality reductions begin, how big they are, and how long they last. We illustrate when and how such rate ratio curves from screening trials could be computed, and how they could be used to compare reduction patterns expected with different screening regimens. We encourage trialists to report the necessary data to arrive at such projections.
+
+[View the paper (DOI: 10.1177/0969141313504088)](https://doi.org/10.1177/0969141313504088)

@@ -1,0 +1,19 @@
+---
+title: "Antenatal Corticosteroid Administration and Childhood Respiratory Morbidity: A Regression Discontinuity Study"
+author: "Jennifer A Hutcheon, Sam Harper, M Claire Cordingley, Jessica Liauw, M Amanda Skoll, Peter M Socha, Myriam Srour, Joseph Y Ting, Erin C Strumpf"
+subtitle: "Jennifer A Hutcheon, Sam Harper, M Claire Cordingley, Jessica Liauw, M Amanda Skoll, Peter M Socha, Myriam Srour, Joseph Y Ting, Erin C Strumpf"
+description: "BJOG : an international journal of obstetrics and gynaecology (2026)"
+date: "2026-01-01"
+date-format: "YYYY"
+doi: "10.1111/1471-0528.18252"
+categories:
+  - "Evaluation of Clinical Interventions (other)"
+  - "Erin Strumpf"
+  - "Peter Socha"
+  - "Sam Harper"
+citekey: "hutcheon2026"
+---
+
+OBJECTIVE: To determine if routine administration of antenatal corticosteroids affects the risk of infant lower respiratory tract infection and/or childhood asthma. DESIGN: Linked population-based cohort analysed using a regression discontinuity design, which better controls for confounding than standard observational studies. SETTING: British Columbia, Canada. POPULATION: Singleton pregnancies with a maternal admission for delivery between 31 + 0 and 36 + 6 weeks' gestation from 2000 to 2016, with follow-up to 2020. METHODS: We estimated if risks of childhood respiratory outcomes differed between pregnancies admitted just before the Canadian recommended clinical cut-off for antenatal corticosteroid administration of 34 + 0 weeks gestation (i.e., with higher probability of exposure to antenatal corticosteroids; 'exposed') than those admitted just after this cut-off (i.e., with lower probability of exposure; 'unexposed') using log binomial regression (infant lower respiratory infection hospitalisation) and pooled log binomial regression (asthma). MAIN OUTCOME MEASURES: Infant lower respiratory tract infection hospitalisation, inpatient or outpatient asthma diagnosis at 1-18 years. RESULTS: In our cohort of 21 965 children, 412 (1.9%) infants were hospitalised with a lower respiratory tract infection and 2287 (10.4%) were diagnosed with asthma. Routine administration of antenatal corticosteroids was not associated with infant lower respiratory tract infection (risk ratio = 0.95 [95% CI: 0.61, 1.37], risk difference = -0.15 excess cases per 100 [95% CI: -1.30, 0.99]) or childhood asthma (rate ratio = 1.08 [95% CI: 0.88, 1.24] 5.49 excess cases per 100 by age 13 years [95% CI: -1.78, 14.39]). CONCLUSIONS: We found no evidence that routine administration of antenatal corticosteroids affects the risk of later childhood respiratory illnesses.
+
+[View the paper (DOI: 10.1111/1471-0528.18252)](https://doi.org/10.1111/1471-0528.18252)
